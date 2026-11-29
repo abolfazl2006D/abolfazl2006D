@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Abolfazl Delavar 👋
 
-<!--
-**abolfazl2006D/abolfazl2006D** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior .NET Backend Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineering student focused on C# and .NET development. I enjoy building backend applications, REST APIs, and database-driven systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **Languages:** C#, Kotlin
+- **Backend:** ASP.NET Core, ASP.NET MVC, Web API
+- **Database:** SQL Server, Entity Framework Core
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap
+- **Mobile:** Android Studio, Kotlin
+- **Tools:** Visual Studio, SSMS, Git, GitHub
+
+### 🚀 Featured Projects
+
+- Real-Time Chat Application — ASP.NET Core, SignalR, JWT, SQL Server
+- Guesthouse Management API — ASP.NET Core Web API
+- Online Store — ASP.NET MVC, Bootstrap
+- Library Management App — Kotlin, Android Studio
+
+### 🎓 Education
+
+Associate Degree Student in Software Engineering  
+Islamic Azad University, Mashhad
+
+### 📫 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/abolfazl-delavar/)
+- [GitHub](https://github.com/abolfazl2006D)
